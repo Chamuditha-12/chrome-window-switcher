@@ -2,7 +2,7 @@
 
 All notable changes to Chrome Window Switcher will be documented in this file.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-14
 
 ### Added
 
