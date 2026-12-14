@@ -1,0 +1,11 @@
+{
+  "name": "chrome-window-switcher",
+  "version": "1.0.0",
+  "description": "A lightweight Chrome extension for switching between two browser windows.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
